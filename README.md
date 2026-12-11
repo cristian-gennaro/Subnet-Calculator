@@ -1,6 +1,6 @@
 # IPv4 Subnet Calculator & VLSM Planner
 
-A Python command-line tool that plans IP addressing for a network, the way a network engineer does when setting up an office. I built it while studying for **CompTIA Network+**.
+A Python command-line tool that plans IP addressing for a network, the way a network engineer does when setting up an office. I built it to put my **CompTIA Network+** skills into practice.
 
 ![VLSM planner output](vlsm-demo.png)
 
@@ -61,8 +61,8 @@ You only need Python 3. There's nothing else to install.
 
 ```bash
 # Download the project
-git clone https://github.com/YOUR-USERNAME/subnet-calculator.git
-cd subnet-calculator
+git clone https://github.com/cristian-gennaro/Subnet-Calculator.git
+cd Subnet-Calculator
 
 # Look up a single IP address
 python3 subnet_calc.py 192.168.1.10/24
@@ -112,5 +112,5 @@ The 8 tests check the tool's results against subnetting problems solved by hand,
 - A simple web version
 
 ## Author
-I built it to put my **CompTIA Network+** skills into practice.
+
 **Cristian Gennaro** | CompTIA Network+
