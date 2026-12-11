@@ -113,4 +113,4 @@ The 8 tests check the tool's results against subnetting problems solved by hand,
 
 ## Author
 I built it to put my **CompTIA Network+** skills into practice.
-**Cristian Gennaro**, CompTIA Network+ certified
+**Cristian Gennaro** | CompTIA Network+
